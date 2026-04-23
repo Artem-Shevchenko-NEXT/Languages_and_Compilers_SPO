@@ -23,7 +23,7 @@ let s1 : register = "$s1"
 let ra : register = "$ra"
 let sp : register = "$sp"
 let fp : register = "$fp"
-
+let gp : register = "$gp"
 let zero : register = "$zero"
 
 type label = string
